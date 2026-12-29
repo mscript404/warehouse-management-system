@@ -1,0 +1,4 @@
+W1,Banana,5.0 kg
+W1,Apple,10.0 kg
+W2,Orange,7.0 kg
+W2,Apple,8.0 kg
