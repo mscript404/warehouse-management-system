@@ -2,7 +2,7 @@
 
 A Java console application that manages warehouses and their inventory, ships products between locations and reports the results.
 
-Built by **Mathilda Stephan** at Antonine University.
+Built by **Mathilda Stephan**
 
 ## Features
 
